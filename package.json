@@ -34,7 +34,7 @@
     "@iconify-json/ri": "^1.2.10",
     "@types/node": "26.6.11",
     "@vitejs/plugin-vue": "^6.1.1",
-    "oxlint": "1.95.0",
+    "oxlint": "1.97.0",
     "sass-embedded": "1.108.2",
     "typescript": "^7.0.2",
     "unocss": "^66.13.1",
