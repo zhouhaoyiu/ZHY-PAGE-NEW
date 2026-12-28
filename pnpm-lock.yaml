@@ -194,8 +194,8 @@ importers:
         specifier: ^2.3.2
         version: 2.3.2(vue@3.5.48(typescript@7.1.2))
       '@fontsource/lato':
-        specifier: 5.3.1
-        version: 5.3.1
+        specifier: 6.0.0
+        version: 6.0.0
       '@vueuse/core':
         specifier: ^15.1.0
         version: 15.1.0(vue@3.5.48(typescript@7.1.2))
@@ -339,8 +339,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource/lato@5.3.1':
-    resolution: {integrity: sha512-3fCexcl0jgsXaKforqhq4OW8R+Fumi0hJMwQGFfbr6yOBWpKhv8HF5DeLnNMB2LKGbTnh8Mv2jvXIXSsEeZHGg==}
+  '@fontsource/lato@6.0.0':
+    resolution: {integrity: sha512-lJlbI/SmC43kX9v3vIdx7BJmn/zA8ZGiHJsyyyGi59mC3SqKTEqte6+8nJOdc3NeVhoCPMkGqwlTkHmKWYPPNw==}
 
   '@iconify-json/ep@1.2.4':
     resolution: {integrity: sha512-dtKOueYp1CRxAUW+GayIiuHqOlELfO0W3QiHOH4NjvKtBn2uxZbByIKQ+7B1Hj+AgZrhWTie3QKYkZn+VQVZrw==}
@@ -2399,7 +2399,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource/lato@5.3.1': {}
+  '@fontsource/lato@6.0.0': {}
 
   '@iconify-json/ep@1.2.4':
     dependencies:
