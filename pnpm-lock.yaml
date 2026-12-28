@@ -200,8 +200,8 @@ importers:
         specifier: ^15.1.0
         version: 15.1.0(vue@3.5.48(typescript@7.1.2))
       element-plus:
-        specifier: ^2.14.9
-        version: 2.14.9(vue@3.5.48(typescript@7.1.2))
+        specifier: ^2.14.10
+        version: 2.14.10(vue@3.5.48(typescript@7.1.2))
       glob:
         specifier: ^15.0.8
         version: 15.0.8
@@ -1440,8 +1440,8 @@ packages:
   dot-case@3.0.4:
     resolution: {integrity: sha512-Kv5nKlh6yRrdrGvxeJ2e5y2eRUpkUosIW4A2AS38zwSz27zu7ufDwQPi5Jhs3XAlGNetl3bmnGhQsMtkKJnj3w==}
 
-  element-plus@2.14.9:
-    resolution: {integrity: sha512-ugBD9sxCQNLNhqzQLB2xdtkqGAE395pJ/p8ck8wzKS490lAf6OfANOuZN3+n97fFA7DfTgn/8W+p74e9IIMUYQ==}
+  element-plus@2.14.10:
+    resolution: {integrity: sha512-L1a9UR+xlIWt0jnybHZhRAwT3aH8CXl3bl4GjIB0N4UmjZ6oTiQg65XkdnH2TRNAbjShK+gyoQAVqW4/oRikHA==}
     peerDependencies:
       vue: ^3.3.7
 
@@ -2250,8 +2250,8 @@ packages:
       yaml:
         optional: true
 
-  vue-component-type-helpers@3.3.14:
-    resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
+  vue-component-type-helpers@3.4.4:
+    resolution: {integrity: sha512-+UnAbTiMIaUl9WftpaJo9AcoZFinI6WDFH095S/CaSlbcP/fuPtKWEfk3V62CiK07m/hz5ZwT+5GA2cn95Yn7g==}
 
   vue-pdf-embed@2.1.7:
     resolution: {integrity: sha512-hBtlTsqkAg93s8erZUCeVSFAqqfBtsLzpmS9NAiWOGQ5ZZa0FksGNgzSI79cvGJBkYqGPpNqIlazbImZnb/2wA==}
@@ -3327,7 +3327,7 @@ snapshots:
       no-case: 3.0.4
       tslib: 2.9.1
 
-  element-plus@2.14.9(vue@3.5.48(typescript@7.1.2)):
+  element-plus@2.14.10(vue@3.5.48(typescript@7.1.2)):
     dependencies:
       '@ctrl/tinycolor': 4.3.2
       '@element-plus/icons-vue': 2.3.2(vue@3.5.48(typescript@7.1.2))
@@ -3344,7 +3344,7 @@ snapshots:
       memoize-one: 6.0.0
       normalize-wheel-es: 1.2.0
       vue: 3.5.48(typescript@7.1.2)
-      vue-component-type-helpers: 3.3.14
+      vue-component-type-helpers: 3.4.4
 
   entities@4.5.0: {}
 
@@ -4134,7 +4134,7 @@ snapshots:
       terser: 5.51.4
       yaml: 2.9.0
 
-  vue-component-type-helpers@3.3.14: {}
+  vue-component-type-helpers@3.4.4: {}
 
   vue-pdf-embed@2.1.7(vue@3.5.48(typescript@7.1.2)):
     dependencies:
