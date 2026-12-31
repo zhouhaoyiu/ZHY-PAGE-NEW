@@ -23,7 +23,7 @@
     "@fontsource/lato": "6.0.0",
     "@vueuse/core": "^15.1.0",
     "element-plus": "^2.14.10",
-    "glob": "^15.0.8",
+    "glob": "^15.0.14",
     "vite-plugin-inspect": "^12.1.0",
     "vue": "^3.5.48",
     "vue-pdf-embed": "^2.1.7",

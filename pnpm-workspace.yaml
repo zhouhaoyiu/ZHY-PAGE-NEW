@@ -1,4 +1,6 @@
 overrides:
+  # This site uses Vite SSG's default unformatted output. Its minify-only import is unused.
+  'vite-ssg>html-minifier-terser': '-'
   brace-expansion: 5.0.12
   pdfjs-dist: 6.2.108
   undici: 7.30.1
